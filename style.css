@@ -1,0 +1,403 @@
+ body {
+   font-family: "Cairo", sans-serif;
+ }
+
+
+ .container a {
+   font-size: 10px;
+
+ }
+
+ .d-flex i {
+   padding: 0 12px;
+ }
+
+
+ @media (max-width:767px) {
+   .container a {
+     font-size: 4px;
+     margin-top: 8px;
+   }
+
+   .d-flex i {
+     padding: 0 6px;
+   }
+ }
+
+
+
+ /* 2 */
+.nav-item a {
+  font-size: 15px;
+  font-weight: 500;
+  margin-right: 4px;
+}
+
+#navbar {
+  background-image: url(./imge/Section\ \(1\).png);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  height: 80px;
+}
+
+/* ✅ تنظيم عناصر الـ navbar */
+.navbar .container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.nav-item {
+  margin-left: 6px;
+}
+
+.navbar-nav .nav-item {
+  position: relative;
+}
+
+.navbar-nav .nav-item::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  right: 10px;
+  width: 0;
+  height: 2px;
+  background-color:#198754;
+  transition: width 0.4s ease;
+  transform-origin: right;
+}
+
+.navbar-nav .nav-item:hover::after {
+  width: 85%;
+}
+.cart-icon i:hover{
+  color: #198754;
+}
+
+
+/* ✅ الموبايل */
+@media (max-width: 992px) {
+  .navbar .container {
+    flex-wrap: nowrap;
+  }
+
+  .navbar-collapse {
+    position: absolute;
+    top: 80px;
+    right: 0;
+    width: 100%;
+    background: #fff;
+    padding: 1rem;
+    z-index: 999;
+  }
+ 
+  .cart-icon {
+    order: 3;
+    margin-left: 16px;
+   
+  }
+
+  .navbar-toggler[aria-expanded="true"] {
+    z-index: 1001 !important;
+    position: relative !important;
+  }
+}
+
+
+
+ /* land page */
+
+ .carousel-caption {
+   top: 32%;
+   font-weight: 700;
+   font-family: "Cairo", sans-serif;
+
+ }
+
+ .carousel-caption h5 {
+   font-size: 50px;
+   font-weight: bold;
+ }
+
+ .carousel-caption p {
+   font-family: "Harmattan", sans-serif;
+
+ }
+
+ .carousel-item {
+   height: 80vh;
+ }
+
+ .carousel-item img {
+   height: 100%;
+ }
+
+ @media (max-width:767px) {
+   .carousel-caption h5 {
+     font-size: 16px;
+   }
+
+   .carousel-item {
+     height: 60vh;
+   }
+
+ }
+
+ @media (max-width: 992px) {
+   .nav-link {
+     padding: 10px 20px;
+
+   }
+ }
+
+ /* 3 */
+
+
+ @media (min-width: 992px) {
+   .features-box {
+     position: absolute;
+     right: 13%;
+     top: 82%;
+     width: 75%;
+   }
+ }
+
+ @media (max-width: 767px) {
+   .feature-text {
+     font-size: 9px;
+   }
+ }
+
+ /* product */
+ #shop {
+   margin-top: 100px !important;
+ }
+
+ #shop h2 {
+   font-family: "Cairo", sans-serif;
+   font-size: 40px;
+ }
+
+ .shop-card {
+   width: 100%;
+   max-width: 320px;
+   border-radius: 12px;
+   overflow: hidden;
+   background: #fff;
+   box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+   transition: transform .18s ease, box-shadow .18s ease;
+   direction: rtl;
+ }
+
+ .shop-card:hover {
+   transform: translateY(-6px);
+   box-shadow: 0 12px 30px rgba(0, 0, 0, 0.12);
+ }
+
+ .shop-card .thumb {
+   width: 100%;
+   height: 220px;
+   object-fit: cover;
+ }
+
+ .shop-card .card-body {
+   padding: 14px;
+ }
+
+ .shop-card .title,
+ .card-title {
+   font-size: 1.05rem;
+   font-weight: 700;
+   margin-bottom: 6px;
+
+ }
+
+ .shop-card .desc {
+   font-size: 0.9rem;
+   color: #6b6b6b;
+   min-height: 36px;
+ }
+
+ .shop-card .price {
+   font-size: 1rem;
+   font-weight: 800;
+   color: #0f9d58;
+ }
+
+ .shop-card .card-footer {
+   padding: 10px 14px 16px 14px;
+ }
+
+ .badge-top {
+   position: absolute;
+   left: 12px;
+   top: 12px;
+   background: #ff6b6b;
+   color: #fff;
+   padding: 6px 9px;
+   border-radius: 8px;
+   font-size: 0.8rem;
+   font-weight: bold;
+ }
+
+ @media (max-width: 420px) {
+   .shop-card .thumb {
+     height: 180px;
+   }
+ }
+
+ #cart {
+   min-height: 60px;
+ }
+
+ .cart-item {
+   background: white;
+   border-radius: 8px;
+   padding: 10px 15px;
+   margin-bottom: 8px;
+   box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+ }
+
+ #cart-section {
+   display: none;
+   font-family: "Cairo", sans-serif;
+ }
+
+ /* 5 */
+ #carouselExampleDark {
+   position: relative;
+ }
+
+ #carouselExampleDark::after {
+   content: "";
+   width: 100%;
+   height: 100%;
+   position: absolute;
+   background-color: rgba(0, 0, 0, 0.6);
+   top: 0;
+   left: 0;
+   z-index: 2;
+ }
+
+
+
+ .carousel-caption {
+   position: absolute;
+   z-index: 100;
+ }
+
+ .carousel-indicators {
+   position: absolute;
+   z-index: 200;
+ }
+
+ .main-heading {
+   font-family: "Cairo", sans-serif;
+   /* أو أي خط تحبيه */
+   font-weight: 700;
+   line-height: 1.2;
+ }
+
+ /* للشاشات الكبيرة */
+ @media (min-width: 992px) {
+   .main-heading {
+     font-size: 2rem;
+   }
+
+ }
+
+ /* للشاشات المتوسطة */
+ @media (max-width: 991px) {
+   .main-heading {
+     font-size: 1rem;
+   }
+ }
+
+ /* 6 */
+ .carousel-caption1 {
+   transition: transform 0.5s ease;
+ }
+
+ .carousel-caption1:hover {
+   transform: translateY(-80px);
+ }
+
+ .carousel-caption1 {
+   width: 38%;
+ }
+
+
+ @media (max-width: 992px) {
+   .carousel-caption1 {
+     width: 60%;
+   }
+ }
+
+
+ @media (max-width: 767px) {
+   .carousel-caption1 {
+     width: 75%;
+     text-align: center;
+   }
+
+   .carousel-caption1 h5 {
+     font-size: 1.1rem;
+   }
+ }
+
+
+
+ @media (min-width: 992px) {
+   .food-imge {
+     margin-right: 450px;
+   }
+ }
+
+ @media (max-width: 767px) {
+   .food-imge img {
+     max-width: 90px;
+   }
+ }
+
+ /* 8 */
+ #card-body {
+   bottom: -10%;
+   left: 20%;
+   transform: translateX(-50%);
+   box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+ }
+ #card-body:hover{
+  box-shadow: 0 2px 6px #198754;
+ }
+
+ #contactModal {
+   z-index: 2000;
+ }
+
+ /* footer */
+ .card1 {
+   background-color: #EEC044;
+   padding-top: 15px;
+ }
+
+ .card1 img {
+   width: 12rem;
+   margin-right: 6px;
+   padding: 30px;
+ }
+ .card2{
+  margin-top: 100px;
+ }
+
+ @media (max-width: 992px) {
+   .card1 img {
+     width: 8rem;
+     margin-left: 8px;
+   }
+ }
+ @media (max-width: 767px) {
+   .card1 img {
+     width: 10rem;
+   }
+ }
